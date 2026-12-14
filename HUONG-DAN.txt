@@ -1,0 +1,51 @@
+================================================================================
+  V-KEY v1.8.1 — BỘ GÕ TIẾNG VIỆT THÔNG MINH (WINDOWS 10 / 11 64-BIT)
+  © 2026 V-Key v1.8.1 — Bản quyền thuộc về tác giả Nguyễn Hoàng Vương
+  Ủy viên Ủy ban Kiểm tra Đảng ủy xã Hàm Thạnh, tỉnh Lâm Đồng
+================================================================================
+
+1. CÁCH CHẠY NGAY:
+   - Nhấp đúp file: V-Key.exe (chỉ cần 1 file chạy duy nhất).
+   - Nếu Windows SmartScreen hỏi lần đầu (do file chưa ký chứng chỉ số):
+     Nhấn "More info" -> "Run anyway".
+   - Khi cần gõ vào cửa sổ chạy quyền Administrator:
+     Chuột phải V-Key.exe -> "Run as administrator".
+
+2. PHÍM TẮT & KHAY HỆ THỐNG:
+   - Biểu tượng [V] đỏ (Tiếng Việt) / [E] xanh (Tiếng Anh) góc phải dưới:
+       • Chuột trái : Đổi nhanh V <-> E
+       • Nhấp đúp   : Mở / ẩn bảng điều khiển V-Key
+       • Chuột phải : Menu cài đặt nhanh, mở Clipboard & Kiểm tra cập nhật
+   - Alt + Z (hoặc Ctrl + Shift): Bật / tắt Tiếng Việt toàn hệ thống.
+   - Alt + Shift + V : Mở nhanh Lịch sử Clipboard (lưu tạm tối đa 10 mục trên RAM).
+   - Alt + 1..5 : Chọn nhanh gợi ý số 1..5 trên thanh gợi ý nổi (Tab giữ nguyên chuyển ô).
+   - Esc : Hủy sửa tự động gần nhất (giữ nguyên từ đã bỏ dấu, ghi nhớ không sửa lại).
+
+3. TÍNH NĂNG NỔI BẬT:
+   - Telex & VNI song song, bỏ dấu tự do, kiểu dấu mới/cũ; gõ dấu mượt ngay từ đầu tiên trên trình duyệt (Chrome, Edge, Cốc Cốc, Firefox...) mà không làm hỏng URL; giữ chuẩn chữ viết tắt có dấu gạch chéo/chấm (đ/c, Đ/c, đ/m, 12/QĐ-UBND, bật/tắt, TP.HCM).
+   - Nhúng sẵn bộ từ điển Viet74K (7.579 âm tiết • >70.000 từ ghép hành chính & đời sống) & >41.000 từ tiếng Anh.
+   - 3 chế độ tự sửa lỗi tách biệt rõ rệt: Không sửa | Vừa (Khuyên dùng) | Mạnh (Sửa sâu, nhận diện cả từ sai 2-3 ký tự & tự lên dấu cụm từ ghép).
+   - Bảng gõ tắt có Nhập / Xuất file (.txt / .tsv): chọn thư mục lưu/mở trực tiếp, tương thích cả file gõ tắt xuất từ UniKey / EVKey (UTF-8 & UTF-16).
+   - Lịch sử Clipboard thông minh: tự lưu tạm tối đa 10 văn bản vừa copy trên RAM, xem trước nội dung, nhấp đúp để chép lại nhanh, tự bỏ qua trình quản lý mật khẩu và xóa sạch RAM khi thoát.
+   - Cập nhật tự động có đối chiếu & bảo mật (tab Tự học & TT): tắt mặc định; chỉ kết nối HTTPS tới máy chủ tin cậy khi bật hoặc bấm kiểm tra, đối chiếu SemVer chống hạ cấp, đối chiếu toàn vẹn SHA-256 và xác thực chữ ký số tác giả ECDSA P-256 (Windows CNG) trước khi cài đặt.
+
+4. BẢO MẬT & QUYỀN RIÊNG TƯ:
+   - Không nạp DLL mạng khi gõ (winhttp.dll chỉ nạp tạm từ System32 khi người dùng kiểm tra cập nhật và giải phóng ngay sau đó).
+   - Tự động bỏ qua ô nhập mật khẩu & trình quản lý mật khẩu (cả khi gõ và khi copy Clipboard).
+   - Tự xóa sạch bộ đệm RAM ngay sau mỗi từ, khi chuyển cửa sổ và xóa sạch Clipboard RAM khi thoát.
+   - Bộ lọc chặn học mật khẩu, mã PIN, OTP, số thẻ tín dụng; mã hóa DPAPI.
+   - Chặn lỗi DLL hijacking (chỉ nạp DLL hệ thống từ System32).
+
+5. SAO LƯU & GIỮ NGUYÊN LỊCH SỬ HỌC TỪ KHI CẬP NHẬT BẢN MỚI:
+   - Cùng 1 máy tính: Lịch sử học từ, bảng gõ tắt và cài đặt được lưu tự động
+     trong %APPDATA%\V-Key và đồng bộ ngay file V-Key-TuHoc.dat cùng thư mục
+     V-Key.exe — thay thế V-Key.exe mới KHÔNG bị mất dữ liệu.
+   - Sao lưu riêng / chuyển sang máy khác: Vào tab "Tự học & Thông tin" ->
+     nhấn "Xuất file" để trích xuất ra file V-Key-TuHoc.txt ngay cạnh V-Key.exe.
+     Sau này khi cập nhật bản mới hoặc đổi máy, chỉ cần copy V-Key-TuHoc.txt
+     vào cùng thư mục V-Key.exe là phần mềm tự động nạp lại toàn bộ!
+
+6. FILE LICENSE-Viet74K-GPLv2.txt DÙNG ĐỂ LÀM GÌ?
+   - V-Key nhúng sẵn bộ từ điển tiếng Việt nguồn mở Viet74K (Hồ Ngọc Đức,
+     giấy phép GNU GPLv2). File này nhằm tuân thủ ghi nhận bản quyền nguồn
+     mở khi chia sẻ phần mềm; không ảnh hưởng tới việc chạy V-Key.exe.
