@@ -1,0 +1,10 @@
+# Security guard: NEVER commit private signing keys or user personal data
+*private*.pem
+*.key
+*.pfx
+*.p12
+V-Key-TuHoc.dat
+V-Key-TuHoc.txt
+V-Key-GoTat.txt
+config.ini
+target/
