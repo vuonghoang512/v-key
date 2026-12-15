@@ -1,9 +1,9 @@
 {
   "schema": "vkey-release-v1",
-  "version": "1.8.1",
-  "sha256": "ab97e76b6111a0834bb77869964a1d5c2704c74ab1a5893ad58a4dc805b2f51f",
-  "size": 2080768,
-  "download_url": "https://raw.githubusercontent.com/vuonghoang512/v-key/main/releases/V-Key.exe",
-  "signature_p256_hex": "e08b94e0f8443fb904ed627ab511a492ff707e18ddcac995bfe5c85a56e0405770627c15a564879e8823a1295b4f3f2211e1643194633fe76f01faf5fffa90ec",
-  "notes": "V-Key v1.8.1: Sửa triệt để lỗi gõ dấu kèm dấu hỏi (?) và các dấu câu (&, =, #, ') trả về nguyên bản (ví dụ nayf? → này?); gõ dấu từ đầu trên trình duyệt, tự khởi động Windows 64-bit, sửa từ sai nhiều ký tự, tự động cập nhật ký số ECDSA P-256 + SHA-256."
+  "version": "1.8.2",
+  "sha256": "5102828703586a5cbf8a80ce3c91cf953731e2160385b1c3f1843ac542a80589",
+  "size": 2251264,
+  "download_url": "https://raw.githubusercontent.com/vuonghoang512/v-key/v1.8.2/releases/V-Key.exe",
+  "signature_p256_hex": "bf751763d28c19c863aaa6690812e74fe02887732db0c68616a5cff3a05a3f08f01c47c77f2fb010a0a6d344606fdbb0d52d0eb7f6b4a0b92682312f9a491f79",
+  "notes": ""
 }
