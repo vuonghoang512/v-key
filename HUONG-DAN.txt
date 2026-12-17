@@ -1,6 +1,6 @@
 ================================================================================
-  V-KEY v1.8.3 — BỘ GÕ TIẾNG VIỆT THÔNG MINH (WINDOWS 10 / 11 64-BIT)
-  © 2026 V-Key v1.8.3 — Bản quyền thuộc về tác giả Nguyễn Hoàng Vương
+  V-KEY v1.8.4 — BỘ GÕ TIẾNG VIỆT THÔNG MINH (WINDOWS 10 / 11 64-BIT)
+  © 2026 V-Key v1.8.4 — Bản quyền thuộc về tác giả Nguyễn Hoàng Vương
   Ủy viên Ủy ban Kiểm tra Đảng ủy xã Hàm Thạnh, tỉnh Lâm Đồng
 ================================================================================
 
