@@ -1,6 +1,6 @@
 ================================================================================
-  V-KEY v1.8.1 — BỘ GÕ TIẾNG VIỆT THÔNG MINH (WINDOWS 10 / 11 64-BIT)
-  © 2026 V-Key v1.8.1 — Bản quyền thuộc về tác giả Nguyễn Hoàng Vương
+  V-KEY v1.8.3 — BỘ GÕ TIẾNG VIỆT THÔNG MINH (WINDOWS 10 / 11 64-BIT)
+  © 2026 V-Key v1.8.3 — Bản quyền thuộc về tác giả Nguyễn Hoàng Vương
   Ủy viên Ủy ban Kiểm tra Đảng ủy xã Hàm Thạnh, tỉnh Lâm Đồng
 ================================================================================
 
@@ -15,19 +15,20 @@
    - Biểu tượng [V] đỏ (Tiếng Việt) / [E] xanh (Tiếng Anh) góc phải dưới:
        • Chuột trái : Đổi nhanh V <-> E
        • Nhấp đúp   : Mở / ẩn bảng điều khiển V-Key
-       • Chuột phải : Menu cài đặt nhanh, mở Clipboard & Kiểm tra cập nhật
+       • Chuột phải : Menu cài đặt nhanh, bật/tắt Chế độ Công vụ, mở Clipboard & Kiểm tra cập nhật
    - Alt + Z (hoặc Ctrl + Shift): Bật / tắt Tiếng Việt toàn hệ thống.
    - Alt + Shift + V : Mở nhanh Lịch sử Clipboard (lưu tạm tối đa 10 mục trên RAM).
    - Alt + 1..5 : Chọn nhanh gợi ý số 1..5 trên thanh gợi ý nổi (Tab giữ nguyên chuyển ô).
    - Esc : Hủy sửa tự động gần nhất (giữ nguyên từ đã bỏ dấu, ghi nhớ không sửa lại).
 
 3. TÍNH NĂNG NỔI BẬT:
-   - Telex & VNI song song, bỏ dấu tự do, kiểu dấu mới/cũ; gõ dấu mượt ngay từ đầu tiên trên trình duyệt (Chrome, Edge, Cốc Cốc, Firefox...) mà không làm hỏng URL; giữ chuẩn chữ viết tắt có dấu gạch chéo/chấm (đ/c, Đ/c, đ/m, 12/QĐ-UBND, bật/tắt, TP.HCM).
-   - Nhúng sẵn bộ từ điển Viet74K (7.579 âm tiết • >70.000 từ ghép hành chính & đời sống) & >41.000 từ tiếng Anh.
+   - Telex & VNI song song, bỏ dấu tự do, kiểu dấu mới/cũ; giữ chuẩn toàn bộ nguyên âm đơn & từ ngắn tiếng Việt (á, í, ì, ò, ỏ, ú, â, ă, há, hí, thí, nơ, trê...), dấu câu (này?, 'tiếng Việt'), chữ viết tắt (đ/c, Đ/c, 12/QĐ-UBND, TP.HCM) và gõ dấu mượt từ từ đầu trên trình duyệt.
+   - Nhúng sẵn bộ từ điển Viet74K (7.579 âm tiết • >70.000 từ ghép hành chính & đời sống) & >41.000 từ tiếng Anh (vẫn giữ mượt câu tiếng Anh nhờ khôi phục ngược đầu câu).
    - 3 chế độ tự sửa lỗi tách biệt rõ rệt: Không sửa | Vừa (Khuyên dùng) | Mạnh (Sửa sâu, nhận diện cả từ sai 2-3 ký tự & tự lên dấu cụm từ ghép).
+   - Chế độ Công vụ: tắt hoàn toàn lịch sử Clipboard (và xóa sạch RAM Clipboard) cùng tính năng tự học từ sai của V-Key khi bật; vẫn giữ đầy đủ gõ dấu, bảng gõ tắt và Ctrl+C / Ctrl+V của Windows.
    - Bảng gõ tắt có Nhập / Xuất file (.txt / .tsv): chọn thư mục lưu/mở trực tiếp, tương thích cả file gõ tắt xuất từ UniKey / EVKey (UTF-8 & UTF-16).
    - Lịch sử Clipboard thông minh: tự lưu tạm tối đa 10 văn bản vừa copy trên RAM, xem trước nội dung, nhấp đúp để chép lại nhanh, tự bỏ qua trình quản lý mật khẩu và xóa sạch RAM khi thoát.
-   - Cập nhật tự động có đối chiếu & bảo mật (tab Tự học & TT): tắt mặc định; chỉ kết nối HTTPS tới máy chủ tin cậy khi bật hoặc bấm kiểm tra, đối chiếu SemVer chống hạ cấp, đối chiếu toàn vẹn SHA-256 và xác thực chữ ký số tác giả ECDSA P-256 (Windows CNG) trước khi cài đặt.
+   - Cập nhật tự động tải nền có đối chiếu & bảo mật (tab Tự học & TT): tắt mặc định; tải nền không treo giao diện qua HTTPS tới máy chủ tin cậy, đối chiếu SemVer chống hạ cấp, xác thực chữ ký số tác giả ECDSA P-256 (Windows CNG) và đối chiếu toàn vẹn SHA-256 trước khi thay tệp.
 
 4. BẢO MẬT & QUYỀN RIÊNG TƯ:
    - Không nạp DLL mạng khi gõ (winhttp.dll chỉ nạp tạm từ System32 khi người dùng kiểm tra cập nhật và giải phóng ngay sau đó).
