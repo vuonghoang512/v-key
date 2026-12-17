@@ -1,9 +1,9 @@
 {
   "schema": "vkey-release-v1",
-  "version": "1.8.3",
-  "sha256": "f6f04cde137d647c56e135c600c4c13b116875d67f667ca3d65cae7714e8d157",
-  "size": 2098176,
+  "version": "1.8.4",
+  "sha256": "f9910e7339c58a8023753b99783c154da2ebfc01643d10af1604178a835814c0",
+  "size": 2124800,
   "download_url": "https://raw.githubusercontent.com/vuonghoang512/v-key/main/releases/V-Key.exe",
-  "signature_p256_hex": "c11d3065cf9306701d5eb9d241b903dda0d7856cb7ac1790f88f59805b1946f0e79e377d227b9ee00bd7a762c172aa6139800b3697d1d62f112ea84220da2f85",
-  "notes": "V-Key v1.8.3: Sửa triệt để lỗi gõ nguyên âm đơn & từ ngắn tiếng Việt (as → á, is → í, if → ì, of → ò, or → ỏ, us → ú, aa → â, aw → ă, aas → ấ, aws → ắ, has → há, his → hí, this → thí, now → nơ, tree → trê, var → vả, def → dè, ref → rè...) đồng thời giữ mượt câu tiếng Anh; giữ trọn Chế độ Công vụ (tắt lịch sử Clipboard & tự học từ sai) và tải bản cập nhật ở chế độ nền có đối chiếu chữ ký số ECDSA P-256 + SHA-256."
+  "signature_p256_hex": "de0845043427cdd0e520673225973b51249de324d76f8955e204425b09c4a11605002f7c8a64f91c687293c33e8fe64724b8a0f9ba1ac6875f16347ad7cae16c",
+  "notes": "V-Key v1.8.4: Hỗ trợ Hồ sơ đồng bộ trọn gói nhúng trực tiếp trong V-Key.exe (Thư viện + Gõ tắt + Tự học + Chặn theo ngữ cảnh); thêm nút Xuất hồ sơ (1 tệp V-Key-HoSo.txt), Nhập hồ sơ (Đồng bộ 100% hoặc Gộp thêm) trong tab Tự học & TT và mục Đồng bộ dữ liệu chuẩn từ V-Key.exe ở khay hệ thống; an toàn giữ nguyên 100% dữ liệu đang có trên máy chính khi nâng cấp."
 }
