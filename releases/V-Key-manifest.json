@@ -1,9 +1,9 @@
 {
   "schema": "vkey-release-v1",
-  "version": "1.8.2",
-  "sha256": "5102828703586a5cbf8a80ce3c91cf953731e2160385b1c3f1843ac542a80589",
-  "size": 2251264,
-  "download_url": "https://raw.githubusercontent.com/vuonghoang512/v-key/v1.8.2/releases/V-Key.exe",
-  "signature_p256_hex": "bf751763d28c19c863aaa6690812e74fe02887732db0c68616a5cff3a05a3f08f01c47c77f2fb010a0a6d344606fdbb0d52d0eb7f6b4a0b92682312f9a491f79",
-  "notes": ""
+  "version": "1.8.3",
+  "sha256": "f6f04cde137d647c56e135c600c4c13b116875d67f667ca3d65cae7714e8d157",
+  "size": 2098176,
+  "download_url": "https://raw.githubusercontent.com/vuonghoang512/v-key/main/releases/V-Key.exe",
+  "signature_p256_hex": "c11d3065cf9306701d5eb9d241b903dda0d7856cb7ac1790f88f59805b1946f0e79e377d227b9ee00bd7a762c172aa6139800b3697d1d62f112ea84220da2f85",
+  "notes": "V-Key v1.8.3: Sửa triệt để lỗi gõ nguyên âm đơn & từ ngắn tiếng Việt (as → á, is → í, if → ì, of → ò, or → ỏ, us → ú, aa → â, aw → ă, aas → ấ, aws → ắ, has → há, his → hí, this → thí, now → nơ, tree → trê, var → vả, def → dè, ref → rè...) đồng thời giữ mượt câu tiếng Anh; giữ trọn Chế độ Công vụ (tắt lịch sử Clipboard & tự học từ sai) và tải bản cập nhật ở chế độ nền có đối chiếu chữ ký số ECDSA P-256 + SHA-256."
 }
